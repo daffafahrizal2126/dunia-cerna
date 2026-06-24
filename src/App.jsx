@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
 
-const ACTIONS = [20, 10, -20, -10, -50];
+const ACTIONS = [5, 10,15, -5, -10, -15];
 
 function clamp(value) {
   return Math.max(0, Math.min(200, value));
